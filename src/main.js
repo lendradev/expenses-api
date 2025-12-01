@@ -1,0 +1,1 @@
+console.log("Initialized main.js");
